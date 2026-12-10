@@ -1,0 +1,17 @@
+PIXEMIO GpuAlive - End User License Agreement (Freeware)
+Copyright (c) 2026 PIXEMIO. All rights reserved.
+
+1. GRANT OF LICENSE
+PIXEMIO grants you a free, non-exclusive, non-transferable license to download, install, and use the compiled executable ("PIXEMIO GpuAlive" / "GpuAlive.exe") for both personal and commercial purposes on any number of Windows computers.
+
+2. RESTRICTIONS
+You may NOT:
+a) Sell, rent, lease, sublicense, or charge any fee for the Software or its redistribution;
+b) Modify, adapt, translate, reverse engineer, decompile, or disassemble the Software;
+c) Remove or alter any copyright notices, branding, or attributions contained within the Software.
+
+3. REDISTRIBUTION
+You may share or redistribute the unmodified original executable file free of charge, provided that this license file (LICENSE.txt) is included and no fee is charged.
+
+4. DISCLAIMER OF WARRANTY
+The software is provided "as is", without warranty of any kind, express or implied, including but not limited to the warranties of merchantability, fitness for a particular purpose, and noninfringement. In no event shall the author or copyright holder be liable for any claim, damages, or other liability arising from, out of, or in connection with the software or the use or other dealings in the software.
